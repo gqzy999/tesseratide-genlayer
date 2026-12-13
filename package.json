@@ -1,0 +1,21 @@
+{
+  "name": "tesseratide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "python3 -m unittest",
+    "verify": "node scripts/verify.mjs",
+    "build": "vite build --base=./",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "@fontsource-variable/space-grotesk": "5.3.1",
+    "@fontsource-variable/unbounded": "5.3.1",
+    "genlayer-js": "2.0.0",
+    "viem": "2.58.13"
+  },
+  "devDependencies": {
+    "vite": "8.4.2"
+  }
+}

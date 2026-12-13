@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tessera Tide · A collective tile studio</title>
+  </head>
+  <body>
+    <div class="waves" aria-hidden="true"></div>
+    <header>
+      <a class="logo" href="./"><span>✽</span>tessera<br />tide</a>
+      <nav>
+        <button id="gallery">Gallery</button
+        ><button id="create">Start a wall ＋</button>
+      </nav>
+      <button id="signature">Sign in</button>
+    </header>
+    <main>
+      <section class="intro">
+        <div id="tag"></div>
+        <h1 id="title"></h1>
+        <p id="brief"></p>
+        <div id="rule"></div>
+        <button id="info">How the wall works →</button>
+      </section>
+      <section class="work">
+        <div id="mount"><div id="board"></div></div>
+        <div id="tools">
+          <button id="undo" aria-label="Undo">↶</button>
+          <div id="inks"></div>
+          <button id="reset" aria-label="Clear">×</button>
+        </div>
+        <div id="caption"></div>
+      </section>
+      <section class="side">
+        <div id="action"></div>
+        <div class="layers">
+          <div class="label">
+            LAYERS &nbsp; / &nbsp; <span id="count"></span>
+          </div>
+          <div id="history"></div>
+        </div>
+        <button id="proof">Provenance →</button
+        ><button id="share">Copy wall link</button>
+      </section>
+    </main>
+    <footer>
+      <span id="fresh"></span><span>GENLAYER · STABLE STUDIONET</span
+      ><a href="https://github.com/gqzy999/tesseratide-genlayer">Source →</a>
+    </footer>
+    <dialog id="panel">
+      <button class="x" onclick="this.parentElement.close()">×</button>
+      <div id="inside"></div>
+    </dialog>
+    <dialog id="pick"></dialog>
+    <aside id="progress" role="status" hidden>
+      <button id="hide">×</button>
+      <div id="message"></div>
+      <span id="receipt"></span><button id="retry">Recheck</button>
+    </aside>
+    <script type="module" src="./studio.js"></script>
+  </body>
+</html>
